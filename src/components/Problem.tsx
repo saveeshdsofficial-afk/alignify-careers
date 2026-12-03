@@ -11,18 +11,18 @@ interface ChallengeItem {
 const CHALLENGES: ChallengeItem[] = [
   {
     num: '01',
-    title: 'Choosing without a map',
-    body: 'Students, graduates and career changers choose roles without knowing how they naturally work, so, many start in places that don’t suit them.',
+    title: 'Choosing your next step',
+    body: 'Whether it’s your first role or your next move, it’s hard to choose well without knowing how you naturally work and where you’d thrive.',
   },
   {
     num: '02',
-    title: 'Guidance that doesn’t scale',
-    body: 'Careers teams do great work, but they can’t sit down with everyone. A Career Playbook gives every student a personal starting point.',
+    title: 'Advice designed for you',
+    body: 'One-on-one career guidance is hard to come by. General advice only goes so far when it doesn’t start with who you are.',
   },
   {
     num: '03',
-    title: 'Showing employability',
-    body: 'Universities need to show how they prepare students for work. A personal playbook for every student is a visible part of that.',
+    title: 'Explaining your strengths',
+    body: 'Applications, interviews and reviews ask what you’re good at and where you fit. It’s easier to answer when you actually know.',
   },
 ]
 
@@ -38,13 +38,13 @@ export default function Problem() {
   return (
     <section className="section problem-section">
       <div className="frame">
-        <div className="section-head centered">
+        <div className="section-head centered wide">
           <span className="label">The Challenge</span>
           <h2 className="section-h">
-            Personal guidance, <span className="it">at scale.</span>
+            Career decisions, <span className="it">without a map.</span>
           </h2>
           <p className="section-deck">
-            Everyone deserves career guidance that fits who they are. Alignify gives each person their own playbook.
+            Most career advice is general. It tells you about jobs, not about you. Alignify starts with you.
           </p>
         </div>
         <div className="problem-grid">

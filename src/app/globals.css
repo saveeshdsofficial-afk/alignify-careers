@@ -330,6 +330,9 @@ h1.hero-title .it {
 .section-head { margin-bottom: 64px; }
 .section-head.centered { text-align: center; max-width: 760px; margin-left: auto; margin-right: auto; }
 .section-head .label { display: inline-block; margin-bottom: 16px; }
+/* Wider head that keeps its heading on one line on larger screens */
+.section-head.centered.wide { max-width: 1080px; }
+@media (min-width: 761px) { .section-head.wide .section-h { white-space: nowrap; } }
 
 .section-h {
   font-family: var(--font-display); font-weight: 700;
@@ -1145,6 +1148,16 @@ footer::before {
 .guide-card { max-width: 1080px; margin: 0 auto; padding: 26px 30px; }
 .guide-grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; }
 .guide-item { padding: 20px 0; border-top: 1px solid var(--line); }
+.guide-sections {
+  display: block; margin-bottom: 6px;
+  font-size: 10.5px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--teal-bright);
+}
+.guide-foot {
+  margin-top: 6px; padding: 20px 0 6px; border-top: 1px solid var(--line);
+  font-size: 13.5px; line-height: 1.55; color: rgba(232, 236, 243, 0.65); text-align: center;
+}
+.pricing-toggle-wrap { display: flex; justify-content: center; margin-bottom: 28px; }
 .guide-item h4 {
   font-family: var(--font-display); font-weight: 700;
   font-size: 16.5px; letter-spacing: -0.01em; color: #e8ecf3; margin-bottom: 4px;

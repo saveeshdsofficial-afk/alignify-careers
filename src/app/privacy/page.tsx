@@ -47,7 +47,7 @@ export default function PrivacyPage() {
         circumstances under which we disclose it, if at all.
       </p>
       <p>
-        If you have any questions about our Privacy Policy, please <a href="/#book-demo">contact us</a>.
+        If you have any questions about our Privacy Policy, please <a href="mailto:careers@alignify.com">contact us</a>.
       </p>
     </LegalPage>
   )

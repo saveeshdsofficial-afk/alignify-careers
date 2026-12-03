@@ -4,7 +4,7 @@ import './globals.css'
 export const metadata: Metadata = {
   title: 'Alignify — Career Playbook',
   description:
-    'A personal Career Playbook: how you work, where you fit and the roles that suit you. For universities and their students, and anyone looking for career guidance.',
+    'A personal Career Playbook: how you work, where you fit and the roles that suit you. Answer 28 questions and get your own.',
   openGraph: {
     title: 'Alignify — Career Playbook',
     description: 'Know your strengths. Find your fit. Grow your career.',

@@ -3,7 +3,7 @@ import Hero from '@/components/Hero'
 import Problem from '@/components/Problem'
 import PCCA from '@/components/PCCA'
 import Pricing, { CareerPlaybook } from '@/components/Solutions'
-import FinalCTA, { DemoFormSection } from '@/components/FinalCTA'
+import FinalCTA from '@/components/FinalCTA'
 import Pipeline from '@/components/Pipeline'
 import Testimonials from '@/components/Testimonials'
 import FAQ from '@/components/FAQ'
@@ -18,7 +18,6 @@ export default function HomePage() {
       <PCCA />
       <CareerPlaybook />
       <Pricing />
-      <DemoFormSection />
       <Pipeline />
       <Testimonials />
       <FAQ />

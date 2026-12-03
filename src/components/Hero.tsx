@@ -19,13 +19,13 @@ function HeroCopy() {
       </h1>
 
       <p className="hero-sub">
-        The Career Playbook is a personal guide to how you naturally work, connect, lead and grow, and the roles that fit you. Universities give it to their students, and anyone can get their own.
+        Whether you’re studying, starting out, changing direction or growing in your role, the Career Playbook shows how you naturally work, connect, lead and grow, and the roles that fit you.
       </p>
 
       <div className="hero-metrics no-delta-arrow">
-        <MetricCell k="Built on" big="DISC" delta="a widely used personality model" />
+        <MetricCell k="Built for" big="Fit" delta="Not Guesswork" />
         <MetricCell k="Questionnaire" big="28" delta="questions" />
-        <MetricCell k="Connecting you to" big="Real Job" delta="opportunities and comparisons" />
+        <MetricCell k="Your playbook" big="21" delta="sections, understanding you" />
       </div>
     </div>
   )

@@ -8,8 +8,11 @@ export default function Pipeline() {
         <div className="section-head centered">
           <span className="label">How It Works</span>
           <h2 className="section-h">
-            Where the insight <span className="it">comes from.</span>
+            From your answers <span className="it">to your playbook.</span>
           </h2>
+          <p className="section-deck">
+            No black box. Your playbook comes from the overall pattern of your answers, matched to guidance grounded in communication psychology.
+          </p>
         </div>
 
         <div className="pipeline-grid">
@@ -33,13 +36,13 @@ function AnswersCell() {
     <div className="pipeline-cell">
       <div className="pipeline-step">
         <span className="label num">01</span>
-        <span className="label" style={{ color: 'var(--slate-soft)' }}>Your Answers</span>
+        <span className="label" style={{ color: 'var(--slate-soft)' }}>Answers to scores</span>
       </div>
       <h4>
-        28 questions <span className="it">about you.</span>
+        Every answer <span className="it">moves a score.</span>
       </h4>
       <p className="desc">
-        The questionnaire asks how you make decisions, deal with people, handle pace and respond to risk. There are no right or wrong answers.
+        Each answer feeds Alignify’s own alignment model, which scores how you think, decide, communicate and work.
       </p>
       <div className="cell-mini">
         {rows.map((r) => (
@@ -64,13 +67,13 @@ function DiscCell() {
     <div className="pipeline-cell">
       <div className="pipeline-step">
         <span className="label num">02</span>
-        <span className="label" style={{ color: 'var(--slate-soft)' }}>DISC</span>
+        <span className="label" style={{ color: 'var(--slate-soft)' }}>Scores to a profile</span>
       </div>
       <h4>
-        Your <span className="it">DISC style.</span>
+        Your blend, <span className="it">not one answer.</span>
       </h4>
       <p className="desc">
-        Your answers are scored against the four DISC styles. Your blend places you on the DISC wheel as one of 16 archetypes, such as the Architect or the Supporter.
+        Across all 28 questions, those scores combine into your overall profile and archetype.
       </p>
       <div className="cell-mini">
         <div className="mini-bar-wrap disc-bars">
@@ -97,13 +100,13 @@ function AiCell() {
     <div className="pipeline-cell">
       <div className="pipeline-step">
         <span className="label num">03</span>
-        <span className="label" style={{ color: 'var(--slate-soft)' }}>Personality AI</span>
+        <span className="label" style={{ color: 'var(--slate-soft)' }}>Profile to guidance</span>
       </div>
       <h4>
-        Powered <span className="it">by Alignify.</span>
+        Matched to <span className="it">proven guidance.</span>
       </h4>
       <p className="desc">
-        Alignify’s personality AI reads your DISC profile and aligns it with the roles, environments and leadership styles that suit you, then writes your Career Playbook.
+        Alignify matches your profile to a library of human-written guidance grounded in communication psychology, and builds your playbook from it.
       </p>
       <div className="cell-mini">
         <div className="do-dont">

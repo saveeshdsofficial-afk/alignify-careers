@@ -17,7 +17,7 @@ export default function TermsPage() {
       </p>
       <p>
         Please direct enquiries about using information on this site via our{' '}
-        <a href="/#book-demo">contact form</a>.
+        <a href="mailto:careers@alignify.com">contact form</a>.
       </p>
 
       <h2>Disclaimer</h2>

@@ -12,8 +12,7 @@ export default function Footer() {
           </div>
           <div className="foot-col">
             <span className="label">Contact</span>
-            {/* TODO: careers contact email not supplied yet */}
-            <span className="fline ph-text">[Contact email]</span>
+            <span className="fline">careers@alignify.com</span>
             <span className="fline">Sydney, Australia</span>
           </div>
         </div>

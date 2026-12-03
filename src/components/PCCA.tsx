@@ -9,20 +9,20 @@ const MATRIX: MatrixRow[] = [
   {
     letter: 'A',
     name: 'Alignment',
-    heading: 'Where you fit',
-    body: 'The environments you thrive in, the ones that drain you, and the types of roles that align with how you naturally work.',
+    heading: 'Fit, not guesswork',
+    body: 'Alignify looks at how well you fit people, places and roles, instead of leaving it to instinct or a job title.',
   },
   {
     letter: 'P',
     name: 'Personality',
-    heading: 'Who you are',
-    body: 'A DISC profile from a 28-question questionnaire: your archetype, personality traits, natural working behaviours, strengths, and blind spots.',
+    heading: 'A proven foundation',
+    body: 'Built on Alignify’s own alignment model, drawing on established personality science, including DISC.',
   },
   {
     letter: 'P',
     name: 'Playbook',
-    heading: 'Your Career Playbook',
-    body: 'A personal guide you keep coming back to: how you work with others, communicate and lead, how you handle pressure, what fulfilment looks like for you, and your career on a page.',
+    heading: 'Insight you can act on',
+    body: 'It all becomes practical guidance you can use, not just a personality label.',
   },
 ]
 
@@ -36,7 +36,7 @@ export default function PCCA() {
             The Alignify <span className="it">model.</span>
           </h2>
           <p className="section-deck">
-            A model that turns knowing yourself into your next career step.
+            Three layers behind every playbook.
           </p>
         </div>
 

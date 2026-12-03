@@ -1,18 +1,44 @@
-interface GuideItem {
+'use client'
+
+import { useState } from 'react'
+
+interface Highlight {
+  sections: string
   title: string
   body: string
 }
 
-// Listed row by row (left, right) to match the two-column layout.
-const GUIDE: GuideItem[] = [
-  { title: 'Who you are', body: 'Your archetype, DISC blend, personality traits and natural working behaviours.' },
-  { title: 'Your energy', body: 'What energises you at work, and what drains you.' },
-  { title: 'Strengths and blind spots', body: 'Your strengths, and the blind spots to watch.' },
-  { title: 'What drives you', body: 'What motivates you in your career.' },
-  { title: 'You and other people', body: 'How you work with others, communicate, come across and build relationships.' },
-  { title: 'Finding your fit', body: 'The environments you thrive in, the ones that drain you, and the roles that align with you.' },
-  { title: 'Under pressure and over time', body: 'Pressure and challenge, fulfilment, your leadership style and the patterns in your career.' },
-  { title: 'Bring it together', body: 'Your career synthesis, and your career on a page.' },
+const HIGHLIGHTS: Highlight[] = [
+  {
+    sections: 'Sections 01–02',
+    title: 'Your archetype, in detail',
+    body: 'Your personality profile and archetype, the traits behind them, and how they show up at work.',
+  },
+  {
+    sections: 'Sections 04–05',
+    title: 'What energises and drains you',
+    body: 'The work that gives you momentum, and the conditions that quietly wear you down.',
+  },
+  {
+    sections: 'Sections 07 and 11',
+    title: 'An honest outside view',
+    body: 'Your blind spots, and how others actually experience you, including where you might be misread.',
+  },
+  {
+    sections: 'Sections 13–15',
+    title: 'Where you’ll thrive',
+    body: 'The environments that bring out your best, the ones that drain you, and the types of roles that align with you.',
+  },
+  {
+    sections: 'Sections 19–20',
+    title: 'Your career, on a page',
+    body: 'The patterns to watch in your career journey, brought together into one clear synthesis.',
+  },
+  {
+    sections: 'Section 21',
+    title: 'Roles matched to your profile',
+    body: 'Specific roles that fit you, with why each one suits you and where that work is in demand in your area.',
+  },
 ]
 
 export function CareerPlaybook() {
@@ -22,29 +48,38 @@ export function CareerPlaybook() {
         <div className="section-head centered">
           <span className="label">The Career Playbook</span>
           <h2 className="section-h">
-            A personal guide for <span className="it">your career.</span>
+            21 sections, <span className="it">written about you.</span>
           </h2>
           <p className="section-deck">
-            Each Career Playbook is built from the person’s own answers, to keep coming back to as their career grows.
+            Not a personality label. A personal guide to your career, built from your own answers.
           </p>
         </div>
 
         <div className="glass guide-card">
           <div className="guide-grid">
-            {GUIDE.map((g) => (
-              <div key={g.title} className="guide-item">
-                <h4>{g.title}</h4>
-                <p>{g.body}</p>
+            {HIGHLIGHTS.map((h) => (
+              <div key={h.title} className="guide-item">
+                <span className="guide-sections">{h.sections}</span>
+                <h4>{h.title}</h4>
+                <p>{h.body}</p>
               </div>
             ))}
           </div>
+          <p className="guide-foot">
+            Plus your working behaviours, strengths, motivations, communication and leadership style, how you handle pressure and what fulfilment looks like for you.
+          </p>
         </div>
       </div>
     </section>
   )
 }
 
+type Plan = 'individual' | 'organisation'
+
 export default function Pricing() {
+  const [plan, setPlan] = useState<Plan>('individual')
+  const individual = plan === 'individual'
+
   return (
     <section className="section solutions-section" id="pricing">
       <div className="frame">
@@ -54,32 +89,54 @@ export default function Pricing() {
             One alignment engine – <br />
             <span className="it">a unique playbook for everyone.</span>
           </h2>
-          <p className="section-deck">
-            Universities give every student in a program their own Career Playbook. Individuals can start straight away.
-          </p>
+          <p className="section-deck">One questionnaire, one personal playbook. Yours to keep.</p>
         </div>
 
-        <div className="pricing-grid">
-          <article className="price-card dark audience-card">
-            <span className="audience-pill">For universities</span>
-            <span className="price-eyebrow">Buy playbooks in bulk</span>
-            <div className="audience-headline">Per student, priced by cohort size</div>
-            <span className="price-rider">Includes the Career Playbook for every student and portal access.</span>
-            <a href="#demo" className="form-btn audience-btn">Book a demo</a>
-          </article>
+        <div className="pricing-toggle-wrap">
+          <div className="audience-toggle" role="tablist">
+            <button
+              type="button"
+              role="tab"
+              aria-selected={individual}
+              className={individual ? 'active' : ''}
+              onClick={() => setPlan('individual')}
+            >
+              Individual
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={!individual}
+              className={!individual ? 'active' : ''}
+              onClick={() => setPlan('organisation')}
+            >
+              Organisation
+            </button>
+          </div>
+        </div>
 
-          {/* Shown as "Coming soon" until playbooks generate automatically (client note).
-              When ready: remove `coming-soon`, the badge, and restore the questionnaire link. */}
-          <article className="price-card dark audience-card individual coming-soon">
-            <span className="coming-soon-badge">Coming soon</span>
-            <span className="audience-pill">For individuals</span>
-            <span className="price-eyebrow">Your own Career Playbook</span>
-            <div className="audience-price">$19.99</div>
-            <span className="price-rider">
-              One-off. For students, graduates and anyone looking for career guidance. Answer 28 questions and your playbook follows.
-            </span>
-            <span className="form-btn audience-btn is-disabled" aria-disabled="true">Coming soon</span>
-          </article>
+        <div className="pricing-grid single">
+          {individual ? (
+            <article className="price-card dark audience-card individual">
+              <span className="audience-pill">One-off</span>
+              <span className="price-eyebrow">Your own Career Playbook</span>
+              <div className="audience-price">$19.99</div>
+              <span className="price-rider">
+                Answer 28 questions in your own time and your playbook follows. Yours to keep and come back to.
+              </span>
+              <a href="#get-started" className="form-btn audience-btn">Start your playbook</a>
+            </article>
+          ) : (
+            <article className="price-card dark audience-card">
+              <span className="audience-pill">For organisations</span>
+              <span className="price-eyebrow">Group access</span>
+              <div className="audience-price">Get a quote</div>
+              <span className="price-rider">
+                Give your students, graduates or team their own Career Playbook, run from one portal.
+              </span>
+              <a href="mailto:careers@alignify.com" className="form-btn audience-btn">Get in touch</a>
+            </article>
+          )}
         </div>
       </div>
     </section>

@@ -34,7 +34,7 @@ export default function Testimonials() {
         <div className="section-head centered">
           <span className="label">Evidence from the field</span>
           <h2 className="section-h">
-            Trusted by <span className="it">universities and students.</span>
+            What people <span className="it">say.</span>
           </h2>
         </div>
 

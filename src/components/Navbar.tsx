@@ -9,8 +9,7 @@ export default function Navbar() {
         <div className="nav-actions">
           {/* TODO: point "Log in" at the Career Playbook portal once its URL is known */}
           <a href="#" className="nav-link">Log in</a>
-          <a href="/#pricing" className="nav-ghost">Get your playbook</a>
-          <a href="/#book-demo" className="nav-cta">Book a demo</a>
+          <a href="/#get-started" className="nav-cta">Start your playbook</a>
         </div>
       </div>
     </nav>
